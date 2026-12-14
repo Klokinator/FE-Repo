@@ -13,3 +13,5 @@ F2U/F2E
 Animation by Nuramon.
 
 Sword versions by Craigrandall55.
+
+Lance (Stab) and Lance (More stabs) edit by ARvc.
